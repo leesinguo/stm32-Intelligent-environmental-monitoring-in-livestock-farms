@@ -1,0 +1,100 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: HU HU, HU, LIC=ZB4EI-TJ0M4-12ZLE-5WJHW-A8NHJ-F2F6K
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.38.0.0
+Toolchain Path:  D:\MDK5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      CMSIS_AGDI.dll V1.33.15.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+E:\stm32学习\接单文件\2025年底开始的单子\BB53512-dht11-mq2-光敏\1.代码\DS1302时钟模块例程\USER\STM32_CGMCU.uvprojx
+Project File Date:  03/20/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\MDK5\ARM\ARMCC\Bin'
+Build target 'DHT11'
+assembling startup_stm32f10x_md.s...
+compiling adcx.c...
+compiling delay.c...
+compiling LDR.c...
+..\HARDWARE\LDR\LDR.h(41): warning:  #1295-D: Deprecated declaration LDR_LuxData - give arg types
+  uint16_t LDR_LuxData();
+..\HARDWARE\LDR\LDR.c: 1 warning, 0 errors
+compiling misc.c...
+compiling usart.c...
+compiling core_cm3.c...
+compiling stm32f10x_usart.c...
+compiling mq135.c...
+..\..\..\..\202510椋庢墖鎺у埗绯荤粺_DHT11_MQ2_MQ7__椋庢墖\1.浠ｇ爜\DS1302鏃堕挓妯″潡渚嬬▼\HARDWARE\MQ-135\mq135.c(97): warning:  #1-D: last line of file ends without a newline
+  }
+..\..\..\..\202510风扇控制系统_DHT11_MQ2_MQ7__风扇\1.代码\DS1302时钟模块例程\HARDWARE\MQ-135\mq135.c: 1 warning, 0 errors
+compiling main.c...
+..\HARDWARE\MQ-2\mq2.h(28): warning:  #1-D: last line of file ends without a newline
+  #endif /* __MQ2_H */
+..\HARDWARE\LDR\LDR.h(41): warning:  #1295-D: Deprecated declaration LDR_LuxData - give arg types
+  uint16_t LDR_LuxData();
+main.c(284): warning:  #1-D: last line of file ends without a newline
+  }
+main.c: 3 warnings, 0 errors
+compiling sys.c...
+compiling stm32f10x_gpio.c...
+compiling stm32f10x_adc.c...
+compiling base64.c...
+compiling MqttKit.c...
+compiling cJSON.c...
+..\NET\CJSON\cJSON.c(55): warning:  #1293-D: assignment in condition
+        if (!(copy = (char*)cJSON_malloc(len))) return 0;
+..\NET\CJSON\cJSON.c(278): warning:  #1293-D: assignment in condition
+  	ptr=str;while ((token=*ptr) && ++len) {if (strchr("\"\\\b\f\n\r\t",token)) len++; else if (token<32) len+=5;ptr++;}
+..\NET\CJSON\cJSON.c(352): warning:  #111-D: statement is unreachable
+  	return p.buffer;
+..\NET\CJSON\cJSON.c(423): warning:  #1293-D: assignment in condition
+  		if (!(new_item=cJSON_New_Item())) return 0; 	/* memory fail */
+..\NET\CJSON\cJSON.c(535): warning:  #1293-D: assignment in condition
+  		if (!(new_item=cJSON_New_Item()))	return 0; /* memory fail */
+..\NET\CJSON\cJSON.c: 5 warnings, 0 errors
+compiling hmac_sha1.c...
+compiling stm32f10x_rcc.c...
+compiling onenet.c...
+..\NET\onenet\src\onenet.c(210): warning:  #1-D: last line of file ends without a newline
+  }
+..\NET\onenet\src\onenet.c: 1 warning, 0 errors
+compiling esp8266.c...
+..\NET\device\src\esp8266.c(105): warning:  #1-D: last line of file ends without a newline
+  }
+..\NET\device\src\esp8266.c: 1 warning, 0 errors
+compiling stm32f10x_tim.c...
+compiling stm32f10x_i2c.c...
+linking...
+Program Size: Code=24322 RO-data=8414 RW-data=72 ZI-data=5880  
+".\Objects\STM32_CGMCU.axf" - 0 Error(s), 12 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil.STM32F1xx_DFP.2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  D:/MDK5/Keil/STM32F1xx_DFP/2.4.1/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:03
+</pre>
+</body>
+</html>
